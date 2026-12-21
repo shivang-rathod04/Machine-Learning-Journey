@@ -1,0 +1,80 @@
+MACHINE LEARNING JOURNEY
+
+A structured learning repository documenting my progress toward becoming a Machine Learning Engineer.
+
+This repository focuses on building strong foundations in Python programming, computer science, mathematics, and machine learning. It contains practice exercises, code implementations, explanations, and notes from my learning process.
+
+LEARNING ROADMAP
+
+Phase 1: Foundations - Status: Completed / In Progress
+Focus: Python syntax, variables, data types, input/output, operators, and problem-solving basics.
+
+Phase 2: Control Flow - Status: Completed / In Progress
+Focus: Conditional statements, loops, nested logic, functions, and modular programming.
+
+Phase 3: Data Structures - Status: In Progress
+Focus: Lists, tuples, sets, dictionaries, strings, and basic algorithmic complexity.
+
+Phase 4: Mathematics for Machine Learning - Status: Upcoming
+Focus: Linear algebra, calculus, probability, and descriptive/inferential statistics.
+
+Phase 5: Data Handling and Visualization - Status: Upcoming
+Focus: NumPy, Pandas, Matplotlib, and Seaborn for data analysis and exploration.
+
+Phase 6: Machine Learning Fundamentals - Status: Upcoming
+Focus: Supervised and unsupervised learning, model evaluation, cross-validation, and feature engineering.
+
+Phase 7: Projects and Applied Experiments - Status: Upcoming
+Focus: End-to-end machine learning projects, from-scratch implementations, and documentation.
+
+Machine-Learning-Journey/
+Phase1-Foundations/
+  Practice Problems/
+    Compound_interest.ipynb
+    Conversion.ipynb
+    First_Five_multiples.ipynb
+    Height_Converter.ipynb
+    Powers_of_number.ipynb
+    area_find.ipynb
+    area_perimeter_parallelogram.ipynb
+    expressions.ipynb
+    gross_salary.ipynb
+    seconds_to_min.ipynb
+    swapping.ipynb
+  chapter1/
+    Comments.ipynb
+  chapter2/
+  chapter3/
+  chapter4/
+  chapter5/
+Phase2-Control_Flow/
+Phase3-Data_Structures/
+README.md
+
+HOW I DOCUMENT MY LEARNING
+
+For each topic, I aim to include:
+
+Concept explanations written in my own words.
+
+Original Python implementations.
+
+Practice problems and working solutions.
+
+Examples, edge cases, and key observations.
+
+Time and space complexity analysis where relevant.
+
+CURRENT FOCUS
+
+Strengthening Python programming fundamentals (data structures and problem solving) while preparing to build the mathematical foundation required for machine learning.
+
+TOOLS AND TECHNOLOGIES
+
+Programming Language: Python
+Developer Tools: Git, GitHub, Jupyter Notebook, Visual Studio Code
+Upcoming Libraries: NumPy, Pandas, Matplotlib, Scikit-learn
+
+LONG-TERM GOAL
+
+Build a strong, practical understanding of machine learning through independent implementations, structured experiments, and real-world projects.
